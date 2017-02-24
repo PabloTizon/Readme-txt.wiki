@@ -1,0 +1,1 @@
+[Ir a página 1](https://github.com/PabloTizon/Readme-txt/wiki)
